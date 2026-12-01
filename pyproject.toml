@@ -25,10 +25,13 @@ dependencies = [
 [project.optional-dependencies]
 # For FREE local version (no cloud costs!)
 local = [
-    "faster-whisper>=1.0",  # Local speech-to-text (Whisper)
-    "ollama>=0.4",          # Local LLM + nomic-embed-text embeddings
-    "rank-bm25>=0.2",       # Lexical half of hybrid collection search
-    "edge-tts>=6.1",        # Free Microsoft TTS
+    "pipecat-ai[silero]>=1.17",  # Streaming pipeline, barge-in, Silero VAD (MIT)
+    "mlx-audio>=0.6.9",          # Voxtral Realtime STT + Kokoro TTS on Apple silicon
+    "mlx-lm>=0.32",              # optional MLX LLM backend (mlx_lm.server)
+    "misaki[en]>=0.9",           # Kokoro English G2P
+    "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+    "ollama>=0.4",               # Local LLM + nomic-embed-text embeddings
+    "rank-bm25>=0.2",            # Lexical half of hybrid collection search
 ]
 # For Vapi cloud version (paid per-minute)
 vapi = [
